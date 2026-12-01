@@ -1,0 +1,60 @@
+body {
+  margin: 0;
+  background: #000;
+  color: #b4c8ff;
+  font-family: "Courier New", monospace;
+  display: flex;
+  justify-content: center;
+}
+
+main {
+  max-width: 96vw; /* le canevas 1400 px reste dans la fenêtre */
+  text-align: center;
+}
+
+h1 {
+  margin: 14px 0 8px;
+  letter-spacing: 8px;
+  color: #be5aff;
+  text-shadow: 0 0 12px #be5aff;
+}
+
+h1 span {
+  color: #ffd23c;
+  text-shadow: 0 0 12px #ffd23c;
+}
+
+#stage canvas {
+  margin: 0 auto;
+  display: block;
+  max-width: 96vw;
+  max-height: calc(100vh - 110px);
+  width: auto !important;
+  height: auto !important;
+  border: 1px solid #1c2350;
+  box-shadow: 0 0 30px rgba(90, 110, 255, 0.25);
+}
+
+.aide {
+  font-size: 13px;
+  opacity: 0.8;
+}
+
+.barre {
+  margin-bottom: 8px;
+}
+
+button {
+  background: #0b1030;
+  color: #b4c8ff;
+  border: 1px solid #5a6eff;
+  border-radius: 5px;
+  padding: 6px 10px;
+  font: inherit;
+  cursor: pointer;
+}
+
+button[aria-pressed="true"] {
+  background: #ffd23c;
+  color: #000;
+}

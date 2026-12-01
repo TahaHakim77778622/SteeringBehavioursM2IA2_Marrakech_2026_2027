@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <title>Phantom Heist</title>
+    <link rel="stylesheet" href="style.css?v=20261201p" />
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.9.4/lib/p5.min.js"></script>
+  </head>
+  <body>
+    <main>
+      <h1>PHANTOM <span>HEIST</span></h1>
+      <div class="barre">
+        <button id="mode">🛠 Architecte (A)</button>
+        <button id="rejouer" hidden>↻ Rejouer</button>
+        <button id="niveaux">🗺 Niveaux (N)</button>
+        <span id="architecte" hidden>
+          <button data-tool="garde">Garde (3)</button>
+          <button data-tool="camera">Caméra (2)</button>
+          <button data-tool="laser">Laser (1)</button>
+          <button data-tool="supprimer">Supprimer</button>
+        </span>
+      </div>
+      <div id="stage"></div>
+      <p class="aide">
+        <b>Échap</b> menu · <b>Souris</b> voleuse · <b>S</b> maintenue : sprint · <b>A</b> architecte ·
+        <b>M</b> son · <b>N</b> niveaux · <b>C</b> vue · <b>molette</b> zoom · <b>Espace</b> pause · <b>+ / −</b> vitesse ·
+        <b>R</b> nouveau casse · <b>D</b> debug · <b>T</b> entraînement · <b>X</b> tout oublier · <b>L</b> niveau suivant (debug)
+      </p>
+    </main>
+
+    <!-- core -->
+    <script src="js/core/Vehicle.js?v=20261201p"></script>
+    <script src="js/core/Path.js?v=20261201p"></script>
+    <script src="js/core/Ray.js?v=20261201p"></script>
+    <script src="js/core/NavGrid.js?v=20261201p"></script>
+    <!-- entities -->
+    <script src="js/entities/Wall.js?v=20261201p"></script>
+    <script src="js/entities/Pillar.js?v=20261201p"></script>
+    <script src="js/entities/DustMote.js?v=20261201p"></script>
+    <script src="js/entities/Loot.js?v=20261201p"></script>
+    <script src="js/entities/Thief.js?v=20261201p"></script>
+    <script src="js/entities/GhostThief.js?v=20261201p"></script>
+    <script src="js/entities/Guard.js?v=20261201p"></script>
+    <script src="js/entities/Camera.js?v=20261201p"></script>
+    <script src="js/entities/Laser.js?v=20261201p"></script>
+    <!-- world / game / ui -->
+    <script src="js/world/Level.js?v=20261201p"></script>
+    <script src="js/world/Background.js?v=20261201p"></script>
+    <script src="js/world/Museum.js?v=20261201p"></script>
+    <script src="js/world/SecurityPlan.js?v=20261201p"></script>
+    <script src="js/game/Heist.js?v=20261201p"></script>
+    <!-- évolution (dossiers 8 et 10) -->
+    <script src="js/evolution/ThiefDNA.js?v=20261201p"></script>
+    <script src="js/evolution/ThiefPopulation.js?v=20261201p"></script>
+    <script src="js/evolution/GuardDNA.js?v=20261201p"></script>
+    <script src="js/evolution/GuardTrainer.js?v=20261201p"></script>
+    <script src="js/evolution/Trainer.js?v=20261201p"></script>
+    <script src="js/game/Architect.js?v=20261201p"></script>
+    <script src="js/game/Progress.js?v=20261201p"></script>
+    <script src="js/game/Game.js?v=20261201p"></script>
+    <script src="js/ui/Hud.js?v=20261201p"></script>
+    <script src="js/ui/Controls.js?v=20261201p"></script>
+    <script src="js/ui/FitnessChart.js?v=20261201p"></script>
+    <script src="js/ui/MiniMap.js?v=20261201p"></script>
+    <script src="js/game/FollowCamera.js?v=20261201p"></script>
+    <script src="js/audio/SoundManager.js?v=20261201p"></script>
+    <script src="js/sketch.js?v=20261201p"></script>
+  </body>
+</html>
